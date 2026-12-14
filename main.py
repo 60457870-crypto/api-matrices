@@ -7,6 +7,9 @@ from security import crear_token, verificar_password
 
 app = FastAPI(title="API Multiplicación de Matrices")
 
+@app.get("/")
+def inicio():
+    return {"mensaje": "API de multiplicación de matrices", "docs": "/docs"}
 
 def multiplicar(a, b):
     filas_a = len(a)
